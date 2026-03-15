@@ -1,37 +1,73 @@
-My way of working with gdtk solver
+# My way of working with gdtk solver
 
-There are
-1) GDTK (original repo of University of Queensland)
-2) My gdtk on my GitHub page (forked from main gdtk to my profile, github.com/UlaakanLN/gdtk)
-3) Cloned the forked gdtk to my local computer
-4) Created a master and a child branch
-Child branch is the working branch from now on
+I have
 
--How to keep updated with the main university code?
-Sync the forked gdtk on your github profile when necessary 
+1. GDTK (original repo of University of Queensland)
+2. My gdtk on my GitHub page (forked from main gdtk to my profile, github.com/UlaakanLN/gdtk)
+3. Cloned the forked gdtk to my local computer
+4. Created a master and a child branch
+
+So, local child branch is the working branch from now on.
+
+## How to keep updated with the main university code?
+
+* Sync the forked gdtk on your GitHub profile when necessary 
 (You can do it inside your GitHub page)
-In your local computer, switch to master branch (check your branch using "git branch")
-Call "git pull" so from fork to local master
-Then merge the master and child TO the child branch (let child know the updates)
-To do that, switch to child branch ("git switch child") and call "git merge master" 
 
-Note : To check local branch "git branch"
-       To check remote branches "git branch -r"
-       To check status "git status"
+* In your local computer, check your branch and switch to master branch 
+
+```
+git branch
+git switch master
+```
+
+* Pull the updated code from the fork to your local master branch
+
+```
+git pull
+```
+
+* Merge the master and child TO the child branch (let child know the updates). 
+
+```
+git switch child
+git merge master
+```
+ 
+### Note :
+
+* To check remote branches "git branch -r"
+
+## How to upload changes in the code to your profile?
 
 When you make changes/add folders in your local child branch (in any of your computers)
-How to reach these updates from another computer? How to push this updates in the branch to the GitHub profile?
+How can you reach these updates from another computer? How to push this updates in the branch to the GitHub profile?
 
 When you are in the child branch:
-Call "git add ."
-Then "git status"
-You will see the UNCOMMITTED added files
-Then type "git commit -m "added new folder"
-You can write any note you want instead of "added new folder".
-Now you commit the changes you made and you obtain an updated child branch officially
-Then type "git push -u origin child" 
-Now you have to have the child branch updated in your GitHub page.
 
-When you want to work with this updated version on another computer:
+```
+git add
+git status
+```
+
+You will see the UNCOMMITTED added files
+
+```
+git commit -m "added new folder"
+```
+
+You can write any note you want instead of "added new folder" when you make a commit to the code.
+
+Now you commit the changes you made and you obtain an updated child branch officially
+To upload the changes in the code:
+
+```
+git push -u origin child
+```
+
+Now you have the child branch updated in your GitHub page. When you want to work with this updated version on another computer:
+
+```
 git switch child
 git pull
+```
