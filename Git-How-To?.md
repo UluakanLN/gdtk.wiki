@@ -68,6 +68,9 @@ git push -u origin child
 Now you have the child branch updated in your GitHub page. When you want to work with this updated version on another computer:
 
 ```
+git branch --set-upstream-to=origin/child child
 git switch child
 git pull
 ```
+
+The first command given above is required if you did not set tracking with the child branch in the fork and the child branch in your local. When you call "git pull"git must know from where it has to download the updates.
