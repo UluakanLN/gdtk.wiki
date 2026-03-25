@@ -46,7 +46,7 @@ How can you reach these updates from another computer? How to push this updates 
 When you are in the child branch:
 
 ```
-git add
+git add .
 git status
 ```
 
