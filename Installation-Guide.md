@@ -39,7 +39,7 @@ To build Eilmer and other programs in the toolkit, the following packages will b
 
 5. readline development package:
 
-    *libreadline-dev on Debian/Ubuntu/Mint
+    * libreadline-dev on Debian/Ubuntu/Mint
 
     * readline-devel on RedHat/CentOS/Fedora
 
