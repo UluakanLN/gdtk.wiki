@@ -95,7 +95,7 @@ To compile and install Eilmer, move into the eilmer source area and use *make* t
 cd gdtk/src/eilmer
 make install
 ```
-You can install any solver that is located under the gdtk/src path by following the method given above. Another way to install the solvers is as follows (recommended):
+You can install any solver that is located under the gdtk/src path by following the method given above. Another way to install the solvers is as follows (RECOMMENDED !!!!!!):
 
 ```
 cd gdtk/install-scripts
