@@ -94,3 +94,32 @@ You should see an output similar to the following:
   master e0ab4d26 [origin/master: behind 15] gas: Add SSH_mass_factor and r_eq to the database for C2, NC, and CO
 ```
 
+## How to work on latest version of child branch both in github and in local?
+### (Added on 2th of October, 2026)
+Before you start updating the code in local, do the following:
+
+```
+git switch child
+git pull --ff-only origin child
+```
+
+After adding new lines of code, to match the local child branch with the github child branch, do the following:
+
+```
+git add .
+git commit -m "Yaptığım değişikliklerin açıklaması"
+git push origin child
+```
+
+When you would like to fetch the updates in the original gdtk code and sync your master with this one (before following the steps below, you are expected to do "Sync fork" on your master branch in GitHub repo):
+
+```
+git switch master
+git pull --ff-only origin master
+git switch child
+git merge master
+git push origin child
+```
+
+
+
