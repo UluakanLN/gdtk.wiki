@@ -126,7 +126,7 @@ In some cases, when you try to pull your updated folders from the website to the
 git reset --hard origin/child
 ```
 
-## How to work on latest version of child branch both in github and in local?
+## How to replace the tracked folder on the website completely with the local one?
 ### (Added on 20th of October, 2026)
 Sometimes you may need to delete the folders in the website completely and push the folders in your local (i.e. replace the tracked folder completely with the local one). In this case, use the following commands respectively:
 ```
