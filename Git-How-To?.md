@@ -121,5 +121,20 @@ git merge master
 git push origin child
 ```
 
+In some cases, when you try to pull your updated folders from the website to the local, you may encounter missing files or folders in local computer. In this case, the following command may help you to match the folders tracked by git with the ones on the website:
+```
+git reset --hard origin/child
+```
+
+## How to work on latest version of child branch both in github and in local?
+### (Added on 20th of October, 2026)
+Sometimes you may need to delete the folders in the website completely and push the folders in your local (i.e. replace the tracked folder completely with the local one). In this case, use the following commands respectively:
+```
+git add examples/eilmer/2D/mhd-validation/ -A
+git commit -m "Update mhd-validation directory"
+git push origin child-branch-adiniz
+```
+
+
 
 
