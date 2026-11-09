@@ -4,5 +4,6 @@ This wiki contains my installation guide and solver development notes.
 
 ## Pages
 
-- [[Installation Guide]]
+- [[How to install Eilmer4]]
 - [[Git How To?]]
+- [[How to install PITOT?]]
